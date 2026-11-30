@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T15:36:48Z",
+  "generatedAt": "2026-11-30T16:28:59Z",
   "recipes": [
     {
       "id": "it-arancini",
@@ -504,34 +504,6 @@
   },
   "dailyPicks": [
     {
-      "date": "2026-09-24",
-      "recipeID": "it-suppli"
-    },
-    {
-      "date": "2026-09-25",
-      "recipeID": "it-pollo-alla-cacciatora"
-    },
-    {
-      "date": "2026-09-26",
-      "recipeID": "it-panna-cotta"
-    },
-    {
-      "date": "2026-09-27",
-      "recipeID": "it-lasagne-alla-bolognese"
-    },
-    {
-      "date": "2026-09-28",
-      "recipeID": "it-pesto-alla-genovese"
-    },
-    {
-      "date": "2026-09-29",
-      "recipeID": "it-gnocchi-di-patate"
-    },
-    {
-      "date": "2026-09-30",
-      "recipeID": "it-pizza-margherita"
-    },
-    {
       "date": "2026-10-01",
       "recipeID": "it-minestrone"
     },
@@ -866,6 +838,34 @@
     {
       "date": "2026-12-23",
       "recipeID": "it-bucatini-all-amatriciana"
+    },
+    {
+      "date": "2026-12-24",
+      "recipeID": "it-insalata-caprese"
+    },
+    {
+      "date": "2026-12-25",
+      "recipeID": "it-panna-cotta"
+    },
+    {
+      "date": "2026-12-26",
+      "recipeID": "it-panzanella"
+    },
+    {
+      "date": "2026-12-27",
+      "recipeID": "it-pizzette-di-sfoglia"
+    },
+    {
+      "date": "2026-12-28",
+      "recipeID": "it-pizza-margherita"
+    },
+    {
+      "date": "2026-12-29",
+      "recipeID": "it-crostata-di-marmellata"
+    },
+    {
+      "date": "2026-12-30",
+      "recipeID": "it-saltimbocca-alla-romana"
     }
   ]
 }
