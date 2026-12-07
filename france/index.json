@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T16:28:59Z",
+  "generatedAt": "2026-12-07T16:35:08Z",
   "recipes": [
     {
       "id": "fr-blanquette-de-veau",
@@ -498,34 +498,6 @@
   },
   "dailyPicks": [
     {
-      "date": "2026-10-01",
-      "recipeID": "fr-crepes"
-    },
-    {
-      "date": "2026-10-02",
-      "recipeID": "fr-ratatouille"
-    },
-    {
-      "date": "2026-10-03",
-      "recipeID": "fr-gougeres"
-    },
-    {
-      "date": "2026-10-04",
-      "recipeID": "fr-creme-brulee"
-    },
-    {
-      "date": "2026-10-05",
-      "recipeID": "fr-boeuf-bourguignon"
-    },
-    {
-      "date": "2026-10-06",
-      "recipeID": "fr-croque-monsieur"
-    },
-    {
-      "date": "2026-10-07",
-      "recipeID": "fr-blanquette-de-veau"
-    },
-    {
       "date": "2026-10-08",
       "recipeID": "fr-far-breton"
     },
@@ -860,6 +832,34 @@
     {
       "date": "2026-12-30",
       "recipeID": "fr-cassoulet"
+    },
+    {
+      "date": "2026-12-31",
+      "recipeID": "fr-veloute-de-potiron"
+    },
+    {
+      "date": "2027-01-01",
+      "recipeID": "fr-boeuf-bourguignon"
+    },
+    {
+      "date": "2027-01-02",
+      "recipeID": "fr-hachis-parmentier"
+    },
+    {
+      "date": "2027-01-03",
+      "recipeID": "fr-tarte-tatin"
+    },
+    {
+      "date": "2027-01-04",
+      "recipeID": "fr-mousse-au-chocolat"
+    },
+    {
+      "date": "2027-01-05",
+      "recipeID": "fr-poulet-basquaise"
+    },
+    {
+      "date": "2027-01-06",
+      "recipeID": "fr-tartiflette"
     }
   ]
 }
