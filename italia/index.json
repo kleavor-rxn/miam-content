@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T16:35:08Z",
+  "generatedAt": "2026-12-14T21:54:54Z",
   "recipes": [
     {
       "id": "it-arancini",
@@ -504,34 +504,6 @@
   },
   "dailyPicks": [
     {
-      "date": "2026-10-08",
-      "recipeID": "it-insalata-caprese"
-    },
-    {
-      "date": "2026-10-09",
-      "recipeID": "it-panzanella"
-    },
-    {
-      "date": "2026-10-10",
-      "recipeID": "it-ossobuco-alla-milanese"
-    },
-    {
-      "date": "2026-10-11",
-      "recipeID": "it-pollo-alla-cacciatora"
-    },
-    {
-      "date": "2026-10-12",
-      "recipeID": "it-arancini"
-    },
-    {
-      "date": "2026-10-13",
-      "recipeID": "it-tagliatelle-al-ragu"
-    },
-    {
-      "date": "2026-10-14",
-      "recipeID": "it-frittata-di-zucchine"
-    },
-    {
       "date": "2026-10-15",
       "recipeID": "it-gnocchi-di-patate"
     },
@@ -866,6 +838,34 @@
     {
       "date": "2027-01-06",
       "recipeID": "it-risotto-ai-funghi"
+    },
+    {
+      "date": "2027-01-07",
+      "recipeID": "it-pasta-e-fagioli"
+    },
+    {
+      "date": "2027-01-08",
+      "recipeID": "it-pesto-alla-genovese"
+    },
+    {
+      "date": "2027-01-09",
+      "recipeID": "it-piadina-romagnola"
+    },
+    {
+      "date": "2027-01-10",
+      "recipeID": "it-tiramisu"
+    },
+    {
+      "date": "2027-01-11",
+      "recipeID": "it-panzanella"
+    },
+    {
+      "date": "2027-01-12",
+      "recipeID": "it-focaccia-genovese"
+    },
+    {
+      "date": "2027-01-13",
+      "recipeID": "it-pizzette-di-sfoglia"
     }
   ]
 }
