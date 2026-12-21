@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:54:54Z",
+  "generatedAt": "2026-12-21T12:31:35Z",
   "recipes": [
     {
       "id": "it-arancini",
@@ -504,34 +504,6 @@
   },
   "dailyPicks": [
     {
-      "date": "2026-10-15",
-      "recipeID": "it-gnocchi-di-patate"
-    },
-    {
-      "date": "2026-10-16",
-      "recipeID": "it-piadina-romagnola"
-    },
-    {
-      "date": "2026-10-17",
-      "recipeID": "it-risotto-alla-milanese"
-    },
-    {
-      "date": "2026-10-18",
-      "recipeID": "it-pizza-margherita"
-    },
-    {
-      "date": "2026-10-19",
-      "recipeID": "it-bucatini-all-amatriciana"
-    },
-    {
-      "date": "2026-10-20",
-      "recipeID": "it-minestrone"
-    },
-    {
-      "date": "2026-10-21",
-      "recipeID": "it-panna-cotta"
-    },
-    {
       "date": "2026-10-22",
       "recipeID": "it-lasagne-alla-bolognese"
     },
@@ -866,6 +838,34 @@
     {
       "date": "2027-01-13",
       "recipeID": "it-pizzette-di-sfoglia"
+    },
+    {
+      "date": "2027-01-14",
+      "recipeID": "it-bucatini-all-amatriciana"
+    },
+    {
+      "date": "2027-01-15",
+      "recipeID": "it-spaghetti-carbonara"
+    },
+    {
+      "date": "2027-01-16",
+      "recipeID": "it-suppli"
+    },
+    {
+      "date": "2027-01-17",
+      "recipeID": "it-tagliatelle-al-ragu"
+    },
+    {
+      "date": "2027-01-18",
+      "recipeID": "it-saltimbocca-alla-romana"
+    },
+    {
+      "date": "2027-01-19",
+      "recipeID": "it-melanzane-alla-parmigiana"
+    },
+    {
+      "date": "2027-01-20",
+      "recipeID": "it-polpette-al-sugo"
     }
   ]
 }

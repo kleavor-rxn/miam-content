@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:54:54Z",
+  "generatedAt": "2026-12-21T12:31:35Z",
   "recipes": [
     {
       "id": "ds-aebleskiver",
@@ -1940,30 +1940,6 @@
   },
   "dailyPicks": [
     {
-      "date": "2026-10-16",
-      "recipeID": "ds-pain-patate"
-    },
-    {
-      "date": "2026-10-17",
-      "recipeID": "ds-sufganiyot"
-    },
-    {
-      "date": "2026-10-18",
-      "recipeID": "ds-besan-laddoo"
-    },
-    {
-      "date": "2026-10-19",
-      "recipeID": "ds-hotteok"
-    },
-    {
-      "date": "2026-10-20",
-      "recipeID": "ds-papanasi"
-    },
-    {
-      "date": "2026-10-21",
-      "recipeID": "ds-kulfi"
-    },
-    {
       "date": "2026-10-22",
       "recipeID": "ds-maamoul"
     },
@@ -2298,6 +2274,34 @@
     {
       "date": "2027-01-13",
       "recipeID": "ds-kulfi"
+    },
+    {
+      "date": "2027-01-14",
+      "recipeID": "ds-mango-pomelo-sago"
+    },
+    {
+      "date": "2027-01-15",
+      "recipeID": "ds-madeleines"
+    },
+    {
+      "date": "2027-01-16",
+      "recipeID": "ds-mustikkapiirakka"
+    },
+    {
+      "date": "2027-01-17",
+      "recipeID": "ds-baesuk"
+    },
+    {
+      "date": "2027-01-18",
+      "recipeID": "ds-gulab-jamun"
+    },
+    {
+      "date": "2027-01-19",
+      "recipeID": "ds-turon"
+    },
+    {
+      "date": "2027-01-20",
+      "recipeID": "ds-nian-gao"
     }
   ]
 }
